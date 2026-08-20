@@ -1,3 +1,0 @@
-// Kahve sipariş türleri ve pişirme modifikatörleri
-const ORD={sade:{label:'Sade',sugar:0,note:'Şekersiz. Acı haber gibi.'},az:{label:'Az şekerli',sugar:1,note:'Bir kaşık.'},orta:{label:'Orta',sugar:2,note:'İki kaşık. Köpüğü kaçmasın.'},sekerli:{label:'Şekerli',sugar:3,note:'Üç kaşık.'},kopuklu:{label:'Köpüklü orta',sugar:2,foam:1,note:'Köpük ideal aralıkta.'},sert:{label:'Sert az şekerli',sugar:1,hot:1,note:'İyice pişsin.'}};
-const MODS={iki:{label:'İki kaynatma',note:'① Köpüğü KIRMIZI çizginin üstüne kabart → ② cezveyi kumdan ÇEK, köpük insin → ③ tekrar kuma koy, köpüğü altın banda getir, dök.',},dinlendir:{label:'Dinlendirilmiş',note:'Piştikten sonra cezveyi kumdan alıp 3 saniye dinlendir, öyle dök.'}};
